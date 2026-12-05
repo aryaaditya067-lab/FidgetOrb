@@ -1,0 +1,9 @@
+<resources>
+    <!-- Swipe-to-dismiss off: most modes use drags. Back button opens the menu instead. -->
+    <style name="Theme.FidgetOrb" parent="android:Theme.DeviceDefault">
+        <item name="android:windowSwipeToDismiss">false</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
