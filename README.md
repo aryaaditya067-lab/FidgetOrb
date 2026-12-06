@@ -1,7 +1,16 @@
-# Fidget Orb — fidget toys and games for Galaxy Watch 6 Classic
+# Fidget Orb
 
-A Wear OS app for the round screen, with haptics, sound and rotating-bezel control: six fidget toys and ten games.
-Written in Kotlin and Jetpack Compose (Canvas) without a game engine.
+**Fidget toys and games for the Galaxy Watch 6 Classic**, with haptics, sound and rotating-bezel control.
+Six fidget toys and ten games, written in Kotlin and Jetpack Compose (Canvas) without a game engine.
+
+<img src="docs/night-village.png" alt="Night Village running on the watch: zombies on the main street, the Butcher boss at the church, crawlers in the graveyard" width="100%">
+
+<sub>Night Village, a first-person 3D zombie shooter with its own renderer: torchlight that follows your aim, flickering street lamps, fog and a heartbeat on your wrist when a zombie is close.</sub>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.1-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Canvas-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Wear OS](https://img.shields.io/badge/Wear%20OS-API%2030%2B-34A853?style=flat-square&logo=wearos&logoColor=white)
+![No game engine](https://img.shields.io/badge/game%20engine-none-24292f?style=flat-square)
 
 **Navigation:** the app opens on a honeycomb menu. Turn the bezel and tap to choose. The **Back button** (lower side key) returns to the menu; pressing Back again on the menu closes the app.
 
